@@ -1,7 +1,7 @@
 {
   "id": "AS45-308265E348D82B562855",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Режиссёр анимационных историй на английском",
   "agent": "avto-english-animation-director",
   "version": "2026.12.15.2",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "23505c2444466cb3f1b7defa58ed3553fccb49b710cb1d6c0556f9a87b863a32"
+  "licensee": "public",
+  "terms_sha256": "06f9b711b71a74039fe6c8723785260e232ea5bfebba9eb1d5f39b2b0fdcd3b2",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }
